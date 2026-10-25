@@ -1,0 +1,6 @@
+{
+  "name": "LoanSure AI — Intelligent Loan Document Verification System",
+  "description": "Modern, professional fintech platform for multi-step loan applications, PDF document consistency checks, and verification with FastAPI backend integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
